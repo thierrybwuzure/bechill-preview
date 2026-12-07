@@ -66,31 +66,7 @@ The home screen is the picture at the top. Then, section by section:
 
 ## Screens on a phone
 
-<table>
-<tr>
-<td valign="top" align="center"><b>Home</b><br><img src="asset/readme/mobile/home.jpg" width="260" alt="Home section on a phone"></td>
-<td valign="top" align="center"><b>Philosophie</b><br><img src="asset/readme/mobile/philosophie.jpg" width="260" alt="Philosophie section on a phone"></td>
-<td valign="top" align="center"><b>Services</b><br><img src="asset/readme/mobile/services.jpg" width="260" alt="Services section on a phone"></td>
-</tr>
-<tr>
-<td valign="top" align="center"><b>Immersion</b><br><img src="asset/readme/mobile/immersion.jpg" width="260" alt="Immersion section on a phone"></td>
-<td valign="top" align="center"><b>Savoir-faire</b><br><img src="asset/readme/mobile/savoir-faire.jpg" width="260" alt="Savoir-faire section on a phone"></td>
-<td valign="top" align="center"><b>Son parcours</b><br><img src="asset/readme/mobile/parcours.jpg" width="260" alt="Son parcours section on a phone"></td>
-</tr>
-<tr>
-<td valign="top" align="center"><b>Formation</b><br><img src="asset/readme/mobile/formation.jpg" width="260" alt="Formation section on a phone"></td>
-<td valign="top" align="center"><b>Certification</b><br><img src="asset/readme/mobile/certification.jpg" width="260" alt="Certification section on a phone"></td>
-<td valign="top" align="center"><b>FAQ</b><br><img src="asset/readme/mobile/faq.jpg" width="260" alt="FAQ section on a phone"></td>
-</tr>
-<tr>
-<td valign="top" align="center"><b>Nous trouver</b><br><img src="asset/readme/mobile/nous-trouver.jpg" width="260" alt="Nous trouver section on a phone"></td>
-<td valign="top" align="center"><b>Avis</b><br><img src="asset/readme/mobile/avis.jpg" width="260" alt="Avis section on a phone"></td>
-<td valign="top" align="center"><b>Contact</b><br><img src="asset/readme/mobile/contact.jpg" width="260" alt="Contact section on a phone"></td>
-</tr>
-<tr>
-<td valign="top" align="center"><b>Footer</b><br><img src="asset/readme/mobile/footer.jpg" width="260" alt="Footer section on a phone"></td>
-</tr>
-</table>
+![All the sections of the page on a phone, shown as a collage](asset/readme/mobile-collage.jpg)
 
 ## How to give feedback
 
