@@ -1,0 +1,4 @@
+# Ne jamais servir les fichiers de notes (Markdown)
+<FilesMatch "\.(md|MD)$">
+    Require all denied
+</FilesMatch>

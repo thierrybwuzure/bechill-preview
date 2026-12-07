@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Chill Massages</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Massage personnalisé, Head Spa, drainage et soins du visage chez Be Chill à Uccle (Bruxelles). Réservez votre moment de détente en ligne.">
+    <!-- Favicon: the hand logo in white on the dark brown of the header (asset/favicon-32.png, favicon-64.png, apple-touch-icon.png) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="./asset/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="./asset/favicon-64.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./asset/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Jost:ital,wght@0,300..500;1,300..500&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap">
+    <link rel="preload" as="image" href="./asset/hero-poster.webp" fetchpriority="high">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a class="skip_link" href="#main">Aller au contenu</a>
+    <header>
+        <div class="header_container">
+            <div class="header_aside header_aside-left">
+
+                <!-- Burger -->
+                <button type="button" class="header_burger-btn" id="burgerBtn" aria-label="Ouvrir le menu" aria-controls="burgerMenu"
+                    aria-expanded="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+                        aria-hidden="true">
+                        <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2.5" d="M3 6h18M3 12h18M3 18h18" />
+                    </svg>
+                </button>
+                <nav class="burger-menu" id="burgerMenu" aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="#top">Accueil</a></li>
+                        <li><a href="#soins_header">Services</a></li>
+                        <!-- <li><a href="#tarifs">Tarifs</a></li> -->
+                        <li><a href="#formation">Formations</a></li>
+                        <li><a href="#formation-details">Parcours</a></li>
+                        <li class="nav_right_copy"><a href="#faq">FAQ</a></li>
+                        <li class="nav_right_copy"><a href="#nous_trouver">Nous trouver</a></li>
+                        <li class="nav_right_copy"><a href="#avis">Avis</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header_center">
+                <a class="header_logo_link" href="#top" aria-label="Be Chill, retour à l'accueil"><img class="header_hand_logo" src="./asset/logo-wordmark-360.webp" alt="Be Chill logo" width="360" height="130"></a>
+            </div>
+            <div class="header_aside header_aside-right">
+                <nav class="header_nav_right" aria-label="Navigation secondaire">
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#nous_trouver">Nous trouver</a></li>
+                        <li><a href="#avis">Avis</a></li>
+                    </ul>
+                </nav>
+                <a href="#contact" class="contact-btn">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+    <!-- Section 1 - Hero -->
+
+    <div id="top" class="hero-container">
+        <!-- Hero video disabled for now so the hero image shows
+        <video class="hero-video" autoplay muted loop playsinline aria-hidden="true"
+            poster="./asset/hero-poster.jpg">
+            <source src="./asset/professional-masseuse-gently-applying-pressure-to-2026-01-21-16-33-57-utc.mp4"
+                type="video/mp4">
+        </video> -->
+        <img class="logo_typo" src="./asset/logo-hands-480.webp" alt="Be Chill logo" width="480" height="419">
+        <h1 class="hero-p1"><span class="nw">Prenez soin</span> <span class="nw">de&nbsp;votre esprit</span><br><span class="hero-p1-span"><i><span class="nw">en prenant soin</span> <span class="nw">de&nbsp;votre corps</span></i></span></h1>
+        <p class="hero-p2">Massage personnalisé & rituels de bien-être</p>
+        <a class="cta1" href="https://salonkee.be/salon/be-chill" target="_blank" rel="noopener">S'offrir un instant</a>
+        <!-- TRIAL option 1: the two texts in a line at the bottom of the hero (compare with option 3 in Philosophie) -->
+        
+    </div>
+
+    <!-- Section 2 - Philosophy-->
+
+    <div class="philo_container">
+        <small>Notre philosophie</small>
+        <h2>Le toucher <br><span class="philo_h2-span"><i>de l'âme</i></span></h2>
+        <p>Passionnée par les bienfaits du massage,
+            formée aux techniques venues des
+            quatre coins du monde, Be Chill vous
+            accompagne vers une détente profonde,
+            entre corps et esprit.</p>
+        <img class="star_icon" src="./asset/star.svg" alt="star icon" width="25" height="25">
+    </div>
+
+    <!-- Section 3 - Nos Soins -->
+
+    <div class="soins_container">
+
+        <div id="soins_header" class="soins_header">
+            <small class="section_label">Nos soins</small>
+            <h2 class="section_title">L'essentiel<span><i> du bien-être</i></span></h2>
+        </div>
+
+        <div>
+            <div class="soins">
+                <picture>
+                    <source srcset="./asset/service-massage-desktop.webp">
+                    <img class="soins_img soins_img_massage soins_img_landscape" src="./asset/service-massage.jpg"
+                        alt="Séance de massage">
+                </picture>
+                <div class="flex">
+                    <h3>Massage</h3>
+                    <p>Du relaxant au Deep Tissu, en passant par le massage à la bougie, aux pierres chaudes ou encore le suédois :
+                        différents rituels adaptés à vos besoins, pour détendre, dénouer et revitaliser votre corps.</p>
+                    <a href="https://salonkee.be/salon/be-chill" target="_blank" rel="noopener">Réserver</a>
+                </div>
+            </div>
+            <div class="soins flex_reverse">
+                <picture>
+                    <source srcset="./asset/service-soin-visage-desktop.webp">
+                    <img class="soins_img soins_img_landscape" src="./asset/service-soin-visage.jpg"
+                        alt="Soin visage">
+                </picture>
+                <div class="flex">
+                    <h3>Soins visage <span class="amp">&amp;</span> anti-âge</h3>
+                    <p>Des soins personnalisés pour chaque besoin : nettoyage profond, Glow, soins liftants et sculptants,
+                        ainsi que des protocoles aux exosomes et ADN de saumon. Pour une peau plus lumineuse, lisse, hydratée et visiblement revitalisée.</p>
+                    <a href="https://salonkee.be/salon/be-chill" target="_blank" rel="noopener">Réserver</a>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="soins">
+                <picture>
+                    <source srcset="./asset/service-head-spa-centered.webp">
+                    <img class="soins_img soins_img_landscape" src="./asset/service-head-spa.jpg"
+                        alt="Séance de Head Spa">
+                </picture>
+                <div class="flex">
+                    <h3>Head Spa</h3>
+                    <p>Rituel de soin du cuir chevelu inspiré des techniques japonaises, associant détente, massage et soins ciblés.
+                        Une véritable parenthèse de bien-être pour le cuir chevelu, les cheveux et l’esprit.</p>
+                    <a href="https://salonkee.be/salon/be-chill" target="_blank" rel="noopener">Réserver</a>
+                </div>
+            </div>
+            <div class="soins flex_reverse">
+                <picture>
+                    <source srcset="./asset/service-drainage-desktop.webp">
+                    <img class="soins_img soins_img_landscape" src="./asset/service-drainage.jpg"
+                        alt="Soin drainage lymphatique">
+                </picture>
+                <div class="flex">
+                    <h3>Drainage <span class="amp">&amp;</span> Silhouette</h3>
+                    <p>Des soins du corps adaptés à chaque objectif : drainage doux, techniques sculptantes,
+                        madérothérapie et protocoles minceur Germaine de Capuccini. Pour alléger, remodeler et sublimer la silhouette.</p>
+                    <a href="https://salonkee.be/salon/be-chill" target="_blank" rel="noopener">Réserver</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Immersion -->
+
+    <div class="immersion_container">
+        <div id="immersion_header" class="immersion_header">
+            <small class="section_label">L’expérience</small>
+            <h2 class="section_title">Une immersion<span><i> <br>complète</i></span></h2>
+        </div>
+        <div class="immersion_deco" aria-hidden="true"><span></span></div>
+        <div class="immersion_box">
+            <p class="immersion_num">01</p>
+            <div class="immersion_texte">
+                <h3>Lumière tamisée</h3>
+                <p>Dès votre arrivée, l’atmosphère vous enveloppe. La lumière douce et chaude prépare votre corps à
+                    lâcher
+                    prise.</p>
+            </div>
+        </div>
+        <hr>
+        <div class="immersion_box">
+            <p class="immersion_num">02</p>
+            <div class="immersion_texte">
+                <h3>Questionnaire personnalisé</h3>
+                <p>Allergènes, antécédents, zones de tension. Chaque séance commence par une écoute attentive et
+                    bienveillante.
+                </p>
+            </div>
+        </div>
+        <hr>
+        <div class="immersion_box">
+            <p class="immersion_num">03</p>
+            <div class="immersion_texte">
+                <h3>Musique immersive</h3>
+                <p>Sons naturels et vibrations douces. La musique guide votre esprit vers une connexion émotionnelle
+                    profonde.
+                </p>
+            </div>
+        </div>
+        <hr>
+        <div class="immersion_box">
+            <p class="immersion_num">04</p>
+            <div class="immersion_texte">
+                <h3>Boisson offerte</h3>
+                <p>En fin de séance, une boisson chaude vous est offerte. Un moment de retour à soi, en douceur et en
+                    silence.
+                </p>
+            </div>
+        </div>
+        <hr>
+        <div class="immersion_box">
+            <p class="immersion_num">05</p>
+            <div class="immersion_texte">
+                <h3>Gant chaud de clôture</h3>
+                <p>Le rituel de fin. Un gant chaud parfumé pour sceller le bien-être de la séance et vous ancrer dans la
+                    détente.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION FORMATION / SAVOIR-FAIRE -->
+    <section id="formation" class="formation-hero">
+
+        <div class="hero-overlay">
+
+            <p class="hero-tag">SAVOIR-FAIRE</p>
+
+            <h2 class="hero-title">
+                La transmission <br>
+                <span>du geste juste</span>
+            </h2>
+
+            <!-- TODO: confirm this line with the client (draft copy, taken from the "Son parcours" text) -->
+            <p class="hero-lead">Je transmets mes gestes et mon expérience à celles et ceux qui veulent faire du massage
+                leur métier.</p>
+
+            <p class="hero-credentials">
+                <span>Magic Hands</span>
+                <span>École reconnue</span>
+                <span>Diplôme esthétique</span>
+                <span>Techniques internationales</span>
+            </p>
+
+            <div class="hero-actions">
+                <a href="#programme" class="hero-button">Découvrir la formation</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Formation details: bio, programme, certificate, students -->
+    <section id="formation-details" class="formation-details">
+
+        <div class="formation_band formation_band_bio">
+        <div class="formation_bio">
+            <h2 class="section_title">Son parcours</h2>
+
+            <p>Le massage est entré dans ma vie bien avant de devenir mon métier. J’ai toujours été touchée par le
+                pouvoir du toucher : cette capacité à apaiser, à libérer les tensions et à redonner à chacun un moment
+                rien qu’à lui. C’est cette conviction qui m’a poussée à me former et à faire de cette passion ma
+                profession.</p>
+
+            <div class="formation_divider" role="separator"></div>
+
+            <p>Le chemin n’a pas toujours été simple. Il m’a fallu de la patience, de la rigueur et beaucoup de
+                persévérance pour me faire une place dans un univers exigeant. Cette détermination m’a ouvert les portes
+                d’Aspria à Bruxelles, puis du David Lloyd, deux établissements haut de gamme où j’ai pu affiner ma
+                pratique auprès d’une clientèle exigeante, enrichir mes techniques et comprendre ce qui fait réellement
+                la différence dans un soin.</p>
+
+            <div class="formation_divider" role="separator"></div>
+
+            <p>Au fil des années, j’ai accumulé un savoir-faire, des gestes et une expérience du terrain que je souhaite
+                aujourd’hui partager. C’est pourquoi j’ai décidé de transmettre ce que j’ai appris à celles et ceux qui
+                rêvent de suivre la même voie. Mon objectif : vous donner les clés, techniques comme humaines, pour
+                exercer ce beau métier avec confiance et professionnalisme.</p>
+
+            <div class="formation_bio_photo">
+                <img src="./asset/formation-bio.jpg" alt="" width="900" height="1046" loading="lazy">
+            </div>
+        </div>
+        </div>
+
+        <div id="programme" class="formation_band formation_band_programme">
+        <!-- TODO: confirm this label and title with the client (draft copy, written from the 8 steps of the programme) -->
+        <small class="section_label">Programme</small>
+        <h2 class="section_title">Formation <br><span><i>Be Chill</i></span></h2>
+        <div class="formation_programme" role="region" aria-label="Programme de la formation">
+            <ol class="programme_list">
+                <li><span class="programme_num">01</span><span>Présentation de la formation &amp; la philosophie de Be
+                        Chill</span></li>
+                <li><span class="programme_num">02</span><span>Hygiène &amp; préparation</span></li>
+                <li><span class="programme_num">03</span><span>Matériel et les huiles essentielles</span></li>
+                <li><span class="programme_num">04</span><span>Notion d’anatomie pour le Massage Chill</span></li>
+                <li><span class="programme_num">05</span><span>Protocole complet du Massage Chill</span></li>
+                <li><span class="programme_num">06</span><span>Contre-indication du massage</span></li>
+                <li><span class="programme_num">07</span><span>Importance de la musique et du rythme (playlist)</span></li>
+                <li><span class="programme_num">08</span><span>Conseils de fin de séance</span></li>
+            </ol>
+        </div>
+        </div>
+
+        <div class="formation_band formation_band_students">
+        <div class="formation_students">
+            <small class="section_label">Certification</small>
+            <h2 class="section_title">Nos étudiantes <br><span><i>certifiées</i></span></h2>
+            <div class="students_row">
+                <picture>
+                    <source media="(min-width: 768px)" srcset="./asset/formation-students-desktop.jpg" width="960" height="1219">
+                    <img class="students_photo" src="./asset/formation-students.jpg" width="800" height="1016"
+                        loading="lazy"
+                        alt="Les étudiantes de la formation Be Chill avec leur formatrice, tenant leur certificat de formation en massage bien-être">
+                </picture>
+                <div class="formation_certificate">
+                    <span class="certificate_icon" aria-hidden="true"><svg viewBox="0 0 3 3" width="24" height="24" fill="none" stroke="currentColor" stroke-width="0.3125" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M1.125 1.5L1.375 1.75L1.875 1.25M2.625 1.5C2.625 1.64774 2.5959 1.79403 2.53936 1.93052C2.48283 2.06701 2.39996 2.19103 2.2955 2.2955C2.19103 2.39996 2.06701 2.48283 1.93052 2.53936C1.79403 2.5959 1.64774 2.625 1.5 2.625C1.35226 2.625 1.20597 2.5959 1.06948 2.53936C0.93299 2.48283 0.808971 2.39996 0.704505 2.2955C0.600039 2.19103 0.517172 2.06701 0.460636 1.93052C0.404099 1.79403 0.375 1.64774 0.375 1.5C0.375 1.20163 0.493526 0.915483 0.704505 0.704505C0.915483 0.493526 1.20163 0.375 1.5 0.375C1.79837 0.375 2.08452 0.493526 2.2955 0.704505C2.50647 0.915483 2.625 1.20163 2.625 1.5Z"/></svg></span>
+                    <h3>Certification <i>Be Chill</i></h3>
+                    <p>Formations certifiées et reconnues.<br>Excellence professionnelle garantie.</p>
+
+                    <ul class="certificate_stats">
+                        <li><strong>100+</strong><span>Praticiens</span></li>
+                        <li><strong>15h</strong><span>Formation</span></li>
+                        <li><strong>98%</strong><span>Satisfaction</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        </div>
+
+    </section>
+
+    <!-- Section Contact -->
+    <!-- Section FAQ -->
+    <section id="faq" class="faq-section">
+        <small class="section_label">FAQ</small>
+        <h2 class="section_title">Questions<br><span>fréquentes</span></h2>
+        <div class="faq-list">
+            <details class="faq-item" name="faq">
+                <summary><span>Comment se déroule une séance ?</span><span aria-hidden="true">+</span></summary>
+                <p>Chaque séance commence par un court questionnaire (allergènes, antécédents, zones de tension). Elle se déroule ensuite dans une lumière tamisée, avec une musique douce, et se termine par un gant chaud parfumé et une boisson chaude offerte.</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Y a-t-il un parking à proximité ?</span><span aria-hidden="true">+</span></summary>
+                <p>Oui, un parking est accessible à proximité. Le cabinet se trouve au 1er étage, Chaussée d’Alsemberg 842 à Uccle : premier escalier à droite, avec un accueil au secrétariat.</p>
+            </details>
+            <details class="faq-item" name="faq">
+                <summary><span>Puis-je adapter un horaire ?</span><span aria-hidden="true">+</span></summary>
+                <p>Oui. Si les horaires affichés ne vous conviennent pas, <a href="#contact">écrivez-moi</a> ou appelez le +32&nbsp;492&nbsp;10&nbsp;05&nbsp;95, et nous verrons ensemble ce qui est possible.</p>
+            </details>
+            <!-- TODO: confirm this answer with the client (no age policy is written anywhere on the site) -->
+            <details class="faq-item" name="faq">
+                <summary><span>Le Head Spa convient-il aux jeunes ?</span><span aria-hidden="true">+</span></summary>
+                <p>Cela dépend de l’âge et du soin choisi. Appelez le +32&nbsp;492&nbsp;10&nbsp;05&nbsp;95 ou <a href="#contact">écrivez-moi</a> avant de réserver : nous en parlerons ensemble.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Section Horaires -->
+
+    <div id="nous_trouver" class="nous_trouver">
+        <div class="nous_header">
+            <small class="section_label">Nous trouver</small>
+            <h2 class="section_title">À votre <span><i> <br>disposition</i></span></h2>
+        </div>
+        <section class="localisation">
+
+            <small>Adresse</small>
+            <div class="container-localisation">
+
+                <div class="info-localisation">
+                    <p class="adresse"><a
+                            href="https://www.google.com/maps/dir/?api=1&amp;destination=Chauss%C3%A9e%20d%27Alsemberg%20842%2C%201180%20Uccle%2C%20Belgique"
+                            target="_blank" rel="noopener">Chaussée d'Alsemberg 842 1180 Uccle, Belgique</a></p>
+                    <p>
+                        1er étage · Premier escalier à droite<br>
+                        Parking accessible · Accueil avec secrétariat
+                    </p>
+
+                    <small class="info_label">Téléphone</small>
+                    <p class="telephone"><a href="tel:+32492100595">+32 492 10 05 95</a></p>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Chauss%C3%A9e%20d%27Alsemberg%20842%2C%201180%20Uccle%2C%20Belgique"
+                        target="_blank" rel="noopener noreferrer" class="btn cta">
+                        Nous trouver
+                    </a>
+                </div>
+            </div>
+
+            <!-- TODO (map trial): the Google Maps embed is commented out for now. Decide whether to remove it
+                 (and the .localisation_map CSS) or bring it back, e.g. at a larger size.
+            <iframe class="localisation_map" title="Carte : Be Chill, Chaussée d'Alsemberg 842, 1180 Uccle"
+                src="https://www.google.com/maps?q=Chauss%C3%A9e+d%27Alsemberg+842,+1180+Uccle,+Belgique&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            -->
+        </section>
+
+        <section class="horaires">
+            <small>Horaires</small>
+
+            <div class="horaire-item">
+                <span class="jour">Lun – Mar</span>
+                <span class="heure">09:30 – 18:00</span>
+            </div>
+
+            <div class="horaire-item">
+                <span class="jour">Mercredi</span>
+                <span class="heure">09:30 – 12:00</span>
+            </div>
+
+            <div class="horaire-item">
+                <span class="jour">Jeu – Ven</span>
+                <span class="heure">09:30 – 18:00</span>
+            </div>
+
+            <div class="horaire-item">
+                <span class="jour">Samedi</span>
+                <span class="heure">11:30 – 15:00</span>
+            </div>
+
+            <div class="horaire-item">
+                <span class="jour dimanche">Dimanche</span>
+                <span class="heure dimanche">Fermé</span>
+            </div>
+
+            <p class="horaires_note">Besoin d’adapter un horaire ? <a href="#contact">Écrivez-moi.</a></p>
+        </section>
+
+        <div class="nous_map">
+            <iframe
+                src="https://www.google.com/maps?q=Chauss%C3%A9e+d%27Alsemberg+842,+1180+Uccle,+Belgique&amp;hl=fr&amp;z=17&amp;output=embed"
+                title="Plan Google Maps : Be Chill, Chaussée d’Alsemberg 842, Uccle" width="1112" height="343" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Reviews Carousel -->
+
+    <section id="avis" class="reviews" aria-label="Avis clients">
+
+        <small class="section_label reviews_label">Avis clients</small>
+
+        <!-- Looping strip: script.js clones the first cards at the end and slides one card at a time -->
+        <div class="reviews_viewport">
+            <div class="carousel-track">
+
+                <div class="review-card">
+                    <p>Une parenthèse de calme absolu. Jamais je n’avais autant ressenti la détente dans chaque
+                        muscle de mon corps.</p>
+                    <span>Marie L. · Uccle</span>
+                </div>
+
+                <div class="review-card">
+                    <p>Head spa et massage du corps très réussis, j’ai passé un super moment !</p>
+                    <span>Estelle</span>
+                </div>
+
+                <div class="review-card">
+                    <p>Le massage aux pierres chaudes était une révélation. L'accueil, la musique, l'attention
+                        portée — tout était parfait.</p>
+                    <span>Sophie D. · Bruxelles</span>
+                </div>
+
+                <div class="review-card">
+                    <p>Experience au top. Très pro, super gentille. Service nickel &amp; surtout a l’écoute. Merci</p>
+                    <span>Mélina</span>
+                </div>
+
+                <div class="review-card">
+                    <p>Je recommande Be Chill à tous ceux qui cherchent un vrai soin. C’est une expérience
+                        complète, pas juste un massage.</p>
+                    <span>Caroline M. · Forest</span>
+                </div>
+
+                <div class="review-card">
+                    <p>Un moment de détente hors du temps grâce aux doigts de fée d’Anna, je reviendrais c’est
+                        certain</p>
+                    <span>Maud</span>
+                </div>
+
+                <div class="review-card">
+                    <p>Très agréable expérience. Merci</p>
+                    <span>Monique</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="reviews_rating" role="img" aria-label="4,9 étoiles sur 5, 15 avis vérifiés">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <strong aria-hidden="true">4.9<span>/5</span></strong>
+            <span class="avis" aria-hidden="true">15 avis vérifiés</span>
+        </div>
+    </section>
+
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <small class="section_label">CONTACT</small>
+        <h2 class="section_title">Parlons<br><span>ensemble</span></h2>
+        <div class="contact_layout">
+            <form class="contact-form" action="contact.php" method="post">
+                <label class="field"><span>Prénom</span>
+                    <input type="text" name="prenom" maxlength="80" placeholder="Comment vous appelez-vous ?" autocomplete="given-name" required></label>
+                <label class="field"><span>Email ou téléphone</span>
+                    <input type="text" name="contact" maxlength="120" placeholder="Où puis-je vous joindre ?"
+                        autocomplete="email" required></label>
+                <label class="field"><span>Message</span>
+                    <textarea name="message" maxlength="3000" placeholder="Une envie de détente ? Racontez-moi ce dont vous avez besoin." required></textarea></label>
+                <input type="text" name="bc_check" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button type="submit">Envoyer le message</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="contact_photo">
+                <img src="./asset/contact-photo-hands.jpg" alt="" width="1200" height="1049" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="footer_inner">
+            <img class="footer_logo" src="./asset/footer-logo-bechill.png" alt="Be Chill" width="940" height="1000">
+            <div class="social-icons">
+                <div class="social-icons-layout">
+                    <a class="social-book" href="https://salonkee.be/salon/be-chill" target="_blank" rel="noopener noreferrer" aria-label="Réserver sur Salonkee (nouvel onglet)"><img src="./asset/salonkee-logo-white.svg" alt="" width="121" height="22"></a>
+                    <a class="social-left" href="https://www.tiktok.com/@bechill.massages" target="_blank" rel="noopener noreferrer"
+                        aria-label="TikTok">
+                        <img src="./asset/tiktok.svg" alt="TikTok" width="32" height="32">
+                    </a>
+                    <a class="social-center" href="https://www.instagram.com/bechill.massages/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <img src="./asset/instagram.svg" alt="Instagram" width="32" height="32">
+                    </a>
+                    <a class="social-right" href="https://www.facebook.com/Bechill.massages/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook">
+                        <img src="./asset/facebook.svg" alt="Facebook" width="32" height="32">
+                    </a>
+                </div>
+            </div>
+            <p class="footer_legal"><span class="footer_address">Chaussée d'Alsemberg 842, 1180&nbsp;Uccle&nbsp;·&nbsp;Belgique</span> <span class="footer_phone"><a href="tel:+32492100595">0492 10 05 95</a></span> <span class="footer_copy">© <span id="year">2026</span> Be Chill</span></p>
+        </div>
+    </footer>
+
+    <!-- Back to top: shown by script.js once the page is scrolled -->
+    <a href="#top" class="to_top" id="toTop" aria-label="Retour en haut de la page">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M5 15l7-7 7 7" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
