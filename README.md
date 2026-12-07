@@ -78,7 +78,7 @@ List your remarks section by section (Services, Savoir-faire, Parcours, Formatio
 
 ## The first version
 
-The page built during the hackathon at EFP (École de Formation des Professions) by 7 designers and 3 developers stays online, unchanged: https://thierrybwuzure.github.io/bechill_landing_page/
+https://thierrybwuzure.github.io/bechill_landing_page/
 
 ## Built with
 
