@@ -84,3 +84,5 @@ List your remarks section by section (Services, Savoir-faire, Parcours, Formatio
 ## Built with
 
 HTML, CSS and vanilla JavaScript, mobile-first, without frameworks. A small PHP script handles the contact form on a PHP host. Fonts: Playfair Display, DM Sans and Jost.
+
+**Team:** the first version was built during a hackathon at EFP (École de Formation des Professions) by 7 designers and 3 developers.
