@@ -18,7 +18,11 @@ This is the **work-in-progress redesign** of the website of **Be Chill Massages*
 
 ## Screens on a computer
 
-Section by section (the home screen is the picture at the top):
+Section by section:
+
+### Home
+
+![Home screen](asset/readme/home.jpg)
 
 ### Philosophie
 
