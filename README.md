@@ -78,7 +78,8 @@ List your remarks section by section (Services, Savoir-faire, Parcours, Formatio
 
 ## The first version
 
-https://thierrybwuzure.github.io/bechill_landing_page/
+- Site: https://thierrybwuzure.github.io/bechill_landing_page/
+- Repository: https://github.com/thierrybwuzure/bechill_landing_page
 
 ## Built with
 
