@@ -12,9 +12,13 @@ This is the **work-in-progress redesign** of the website of **Be Chill Massages*
 
 > **Note:** the contact form does not send messages on this preview.
 
+## Screens on a phone
+
+![All the sections of the page on a phone, shown as a collage](asset/readme/mobile-collage.jpg)
+
 ## Screens on a computer
 
-The home screen is the picture at the top. Then, section by section:
+Section by section (the home screen is the picture at the top):
 
 ### Philosophie
 
@@ -63,10 +67,6 @@ The home screen is the picture at the top. Then, section by section:
 ### Footer
 
 ![Footer section](asset/readme/footer.jpg)
-
-## Screens on a phone
-
-![All the sections of the page on a phone, shown as a collage](asset/readme/mobile-collage.jpg)
 
 ## How to give feedback
 
